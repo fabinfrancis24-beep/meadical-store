@@ -1,0 +1,5 @@
+meadical store
+A Software Requirements Specification (SRS) for a Medical Store Management System (MSMS)
+ outlines a digital solution to automate pharmacy operations, 
+including inventory tracking, sales, billing, and supplier management. 
+It serves as a blueprint for developers to build a secure, efficient system that replaces manual record-keeping with digital, searchable records. 
